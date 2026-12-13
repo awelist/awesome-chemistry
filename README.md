@@ -113,6 +113,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Labguru](https://www.labguru.com/) – Electronic lab notebook (ELN) and lab management system.
 - [Benchling](https://www.benchling.com/) – Cloud-based ELN and collaboration platform for life sciences.
 - [Molicheck](https://molicheck.com/molarity) – Browser-based molarity, dilution, and solution preparation calculators with worked equations and unit conversions.
+- [SoapCalc.app](https://soapcalc.app/) - Browser-based saponification calculator that works out NaOH or KOH and water amounts for an oil blend from per-oil SAP values, with superfat and fatty-acid-based quality estimates.
 
 ## Visualization & Plotting
 
