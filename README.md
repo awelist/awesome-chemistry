@@ -113,6 +113,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Labguru](https://www.labguru.com/) – Electronic lab notebook (ELN) and lab management system.
 - [Benchling](https://www.benchling.com/) – Cloud-based ELN and collaboration platform for life sciences.
 - [Molicheck](https://molicheck.com/molarity) – Browser-based molarity, dilution, and solution preparation calculators with worked equations and unit conversions.
+- [LagarLab Wine Calculators](https://lagarlab.com/calculadora-so2/en/) – Free molecular SO₂ / sulfite dose and wine alcohol (ABV) calculators for winemaking, with the formulas shown; [open source library](https://github.com/sebas2036/lagarlab-wine-calculators).
 
 ## Visualization & Plotting
 
