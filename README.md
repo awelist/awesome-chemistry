@@ -113,6 +113,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Labguru](https://www.labguru.com/) – Electronic lab notebook (ELN) and lab management system.
 - [Benchling](https://www.benchling.com/) – Cloud-based ELN and collaboration platform for life sciences.
 - [Molicheck](https://molicheck.com/molarity) – Browser-based molarity, dilution, and solution preparation calculators with worked equations and unit conversions.
+- [LagarLab Molecular SO₂ Calculator](https://lagarlab.com/calculadora-so2/en/) – Browser-based calculator for molecular SO₂ and potassium metabisulfite dose from wine pH and free SO₂, with the formulas shown.
 
 ## Visualization & Plotting
 
