@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Benchling](https://www.benchling.com/) – Cloud-based ELN and collaboration platform for life sciences.
 - [Bicarbonate and Alkalinity Reporting Basis Converter](https://waterhabitsguide.com/resources/practical-guides/bicarbonate-and-alkalinity-reporting-basis-converter.html) – Converts bicarbonate concentration to its alkalinity contribution as calcium carbonate and calculates the reverse bicarbonate-equivalent value.
 - [Molicheck](https://molicheck.com/molarity) – Browser-based molarity, dilution, and solution preparation calculators with worked equations and unit conversions.
+- [LagarLab Molecular SO₂ Calculator](https://lagarlab.com/calculadora-so2/en/) – Browser-based calculator for molecular SO₂ and potassium metabisulfite dose from wine pH and free SO₂, with the formulas shown.
 
 ## Visualization & Plotting
 
