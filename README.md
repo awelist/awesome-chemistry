@@ -122,6 +122,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Jmol](http://jmol.sourceforge.net/) – Java-based viewer for chemical structures.
 - [VMD](https://www.ks.uiuc.edu/Research/vmd/) – Visualization tool for molecular dynamics simulations.
 - [Matplotlib](https://matplotlib.org/) – Python plotting library commonly used in chemistry research.
+- [Eigenblick](https://github.com/LBoujon/eigenblick) – Open-source 3D molecular visualizer and output analyzer for quantum chemistry calculations.
 
 ## Learning Resources
 
