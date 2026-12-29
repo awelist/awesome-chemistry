@@ -1,33 +1,33 @@
-# Awesome Chemistry [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Chemistry
 
-[![DOI](https://zenodo.org/badge/1115460118.svg)](https://doi.org/10.5281/zenodo.19673106) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1115460118.svg)](https://doi.org/10.5281/zenodo.19673106)
+
+## Table of Contents
+
+- [Foundations & References](#foundations-references)
+- [Chemical Databases & Open Data](#chemical-databases-open-data)
+- [Computational Chemistry](#computational-chemistry)
+- [Cheminformatics & Molecular Modeling](#cheminformatics-molecular-modeling)
+- [Quantum Chemistry](#quantum-chemistry)
+- [Materials & Solid-State Chemistry](#materials-solid-state-chemistry)
+- [Organic Chemistry](#organic-chemistry)
+- [Inorganic & Coordination Chemistry](#inorganic-coordination-chemistry)
+- [Analytical Chemistry](#analytical-chemistry)
+- [Laboratory Tools & Automation](#laboratory-tools-automation)
+- [Visualization & Plotting](#visualization-plotting)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for **chemistry**, spanning theory, computation, laboratory tools, open datasets, cheminformatics, molecular modeling, and learning materials across organic, inorganic, physical, analytical, and materials chemistry.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Foundations & References](#foundations--references)
-- [Chemical Databases & Open Data](#chemical-databases--open-data)
-- [Computational Chemistry](#computational-chemistry)
-- [Cheminformatics & Molecular Modeling](#cheminformatics--molecular-modeling)
-- [Quantum Chemistry](#quantum-chemistry)
-- [Materials & Solid-State Chemistry](#materials--solid-state-chemistry)
-- [Organic Chemistry](#organic-chemistry)
-- [Inorganic & Coordination Chemistry](#inorganic--coordination-chemistry)
-- [Analytical Chemistry](#analytical-chemistry)
-- [Laboratory Tools & Automation](#laboratory-tools--automation)
-- [Visualization & Plotting](#visualization--plotting)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & References
 
@@ -126,16 +126,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Chem LibreTexts](https://chem.libretexts.org/) – Open-access chemistry textbooks and learning modules.
 - [MIT OpenCourseWare – Chemistry](https://ocw.mit.edu/courses/chemistry/) – University-level chemistry courses.
 - [Khan Academy Chemistry](https://www.khanacademy.org/science/chemistry) – Beginner-friendly chemistry lessons.
 
 ### Guides
+
 - [Organic Chemistry Portal](https://www.organic-chemistry.org/) – Reference materials and reaction guides.
 - [NMR Guide](https://www.spectroscopyonline.com/) – Practical guides for NMR and spectroscopy techniques.
 - [Computational Chemistry Wiki](https://en.wikipedia.org/wiki/Computational_chemistry) – Overview of methods and tools.
 
 ### Courses
+
 - *Physical Chemistry* – Thermodynamics, kinetics, and quantum chemistry foundations.
 - *Organic Chemistry* – Reaction mechanisms and synthesis strategies.
 - *Computational Chemistry* – Simulation and modeling of molecular systems.
@@ -155,4 +158,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
