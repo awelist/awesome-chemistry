@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Benchling](https://www.benchling.com/) – Cloud-based ELN and collaboration platform for life sciences.
 - [Bicarbonate and Alkalinity Reporting Basis Converter](https://waterhabitsguide.com/resources/practical-guides/bicarbonate-and-alkalinity-reporting-basis-converter.html) – Converts bicarbonate concentration to its alkalinity contribution as calcium carbonate and calculates the reverse bicarbonate-equivalent value.
 - [Molicheck](https://molicheck.com/molarity) – Browser-based molarity, dilution, and solution preparation calculators with worked equations and unit conversions.
+- [LabTools](https://labtoolsapp.com/) – Browser-based laboratory calculators and unit converters for dilution, molarity, buffer preparation, calibration curves, chromatography, and analytical chemistry workflows, with an Android app offering additional laboratory and validation tools.
 
 ## Visualization & Plotting
 
